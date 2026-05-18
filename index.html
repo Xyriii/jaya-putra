@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaya Putra - Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">JY</span>
+                <span class="logo-text">Jaya Putra</span>
+            </a>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#fleet" class="nav-link">Our Fleet</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Rent a Car,<br>Drive with <span class="highlight">Confidence</span></h1>
+            <p>Affordable, reliable, and well-maintained vehicles from Jaya Putra.</p>
+            <a href="#fleet" class="btn btn-primary">Browse Our Fleet</a>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="booking-section">
+        <div class="container">
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label>Pickup Location</label>
+                    <input type="text" placeholder="City or airport" required>
+                </div>
+                <div class="form-group">
+                    <label>Pickup Date</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Return Date</label>
+                    <input type="date" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Fleet</span></h2>
+            <p class="section-desc">Choose from a wide range of vehicles to suit your needs.</p>
+            <div class="car-grid" id="carGrid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Why <span class="highlight">Choose Us</span></h2>
+            <p class="section-desc">We make car rental simple and hassle-free.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#128663;</div>
+                    <h3>Wide Selection</h3>
+                    <p>From economy to luxury, we have the perfect car for every trip.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128176;</div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive rates with no hidden fees. What you see is what you pay.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128279;</div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock roadside assistance and customer service.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#9989;</div>
+                    <h3>Well Maintained</h3>
+                    <p>All vehicles are regularly serviced and thoroughly cleaned.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <p class="section-desc">Have questions? Reach out to us anytime.</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>&#128205; Jl. Merdeka No. 123, Jakarta</p>
+                    <p>&#128222; +62 21 1234 5678</p>
+                    <p>&#9993; info@jayaputrarental.com</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <a href="#" class="logo">
+                    <span class="logo-icon">JY</span>
+                    <span class="logo-text">Jaya Putra</span>
+                </a>
+                <p class="footer-tagline">Your trusted car rental partner.</p>
+            </div>
+            <p class="footer-copy">&copy; 2026 Jaya Putra. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scirpt.js"></script>
+</body>
+</html>
